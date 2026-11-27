@@ -1,54 +1,55 @@
 set nocompatible
-"ÉèÖÃÏÔÊ¾ĞĞºÅ
+"è®¾ç½®æ˜¾ç¤ºè¡Œå·
 set nu                         
-"ÉèÖÃÖ÷Ìâ
+"è®¾ç½®ä¸»é¢˜
+let g:solarized_menu=0
 colorscheme solarized
 set background=dark
 "set t_Co=256
-"ÉèÖÃ×ÖÌå
+"è®¾ç½®å­—ä½“
 set guifont=Source_Code_Pro:h10
-"Ò»´ò¿ªvim¾ÍÈ«ÆÁÏÔÊ¾
+"ä¸€æ‰“å¼€vimå°±å…¨å±æ˜¾ç¤º
 autocmd GUIEnter * simalt ~x 
-"Óï·¨¸ßÁÁ
+"è¯­æ³•é«˜äº®
 syntax enable
 syntax on
-"ÉèÖÃ×´Ì¬À¸
+"è®¾ç½®çŠ¶æ€æ 
 set statusline=%F%m%r%h%w\ [TYPE=%Y]\ [ASCII=\%03.3b]\ [HEX=\%02.2B]\ [POS=%l,%v][%p%%]\ [LEN=%L]
-"×Ô¶¯Ê¶±ğ±àÂë
+"è‡ªåŠ¨è¯†åˆ«ç¼–ç 
 set fileencodings=utf-8,gbk,big5
 
-"°ÑÊäÈëµÄtab×Ô¶¯×ª»»³É¿Õ¸ñ£¬PythonÓÃ»§±ØÓÃ~
+"æŠŠè¾“å…¥çš„tabè‡ªåŠ¨è½¬æ¢æˆç©ºæ ¼ï¼ŒPythonç”¨æˆ·å¿…ç”¨~
 set expandtab
-"ÉèÖÃtab¼üÎª4¸ö¿Õ¸ñ
+"è®¾ç½®tabé”®ä¸º4ä¸ªç©ºæ ¼
 set tabstop=4 
-"Ã¿Ò»¼¶×Ô¶¯Ëõ½øµÄ¿Õ¸ñÊı
+"æ¯ä¸€çº§è‡ªåŠ¨ç¼©è¿›çš„ç©ºæ ¼æ•°
 set shiftwidth=4
-"ÉèÖÃ×Ô¶¯ÕÛĞĞ
+"è®¾ç½®è‡ªåŠ¨æŠ˜è¡Œ
 set wrap
 
-"ÏÔÊ¾±ê³ß
+"æ˜¾ç¤ºæ ‡å°º
 set ruler 
-"ÏÔÊ¾ÊúÏß
+"æ˜¾ç¤ºç«–çº¿
 set cursorcolumn
-"È¥µôÊäÈë´íÎóµÄÌáÊ¾ÉùÒô
+"å»æ‰è¾“å…¥é”™è¯¯çš„æç¤ºå£°éŸ³
 set noerrorbells
-"ËÑË÷ºöÂÔ´óĞ¡Ğ´
+"æœç´¢å¿½ç•¥å¤§å°å†™
 set ignorecase
-"¸øÒ³±êÇ©¼ÓÉÏĞòºÅ
+"ç»™é¡µæ ‡ç­¾åŠ ä¸Šåºå·
 set guitablabel=%N.%t 
-"×Ô¶¯²¹È«À¨ºÅ
+"è‡ªåŠ¨è¡¥å…¨æ‹¬å·
 "inoremap ( ()<ESC>i
 "inoremap [ []<ESC>i
 "inoremap { {}<ESC>i
 "inoremap < <><ESC>i
-"Îª¹â±êËùÔÚĞĞ¼ÓÏÂ»®Ïß
+"ä¸ºå…‰æ ‡æ‰€åœ¨è¡ŒåŠ ä¸‹åˆ’çº¿
 set cursorline
-"´úÂëÕÛµş
+"ä»£ç æŠ˜å 
 "set foldmethod=syntax
 filetype on
-"×Ô¶¯°ëÍ¸Ã÷
+"è‡ªåŠ¨åŠé€æ˜
 "au GUIEnter * call libcallnr("vimtweak.dll", "SetAlpha", 230)
-"F2ÇĞ»»²Ëµ¥À¸¡¢¹¤¾ßÀ¸
+"F2åˆ‡æ¢èœå•æ ã€å·¥å…·æ 
 set guioptions-=m
 set guioptions-=T
 map <silent> <F2> :if &guioptions =~# 'T' <Bar>
@@ -58,31 +59,31 @@ map <silent> <F2> :if &guioptions =~# 'T' <Bar>
         \set guioptions+=T <Bar>
         \set guioptions+=m <Bar>
     \endif<CR>
-"ÆÕÍ¨Ä£Ê½ÏÂÊäÈëjson¼´¿É
+"æ™®é€šæ¨¡å¼ä¸‹è¾“å…¥jsonå³å¯
 map json <Esc>:%!python -m json.tool<CR>
 
-"map <F6> <c-e>   "ÉÏ¹öÒ»ĞĞ
-"map <F7> <c-y>   "ÏÂ¹öÒ»ĞĞ
+"map <F6> <c-e>   "ä¸Šæ»šä¸€è¡Œ
+"map <F7> <c-y>   "ä¸‹æ»šä¸€è¡Œ
 
 
-"-----------¿ì½İ¼üÔËĞĞ³ÌĞò-----------"
-"F5ÔËĞĞjava³ÌĞò
+"-----------å¿«æ·é”®è¿è¡Œç¨‹åº-----------"
+"F5è¿è¡Œjavaç¨‹åº
 map <F5> :!javac %&&java %:r <CR>
-"F4ÔËĞĞPython³ÌĞò
+"F4è¿è¡ŒPythonç¨‹åº
 map <F4> :w<cr>:!python %<cr>
 
 
-"-------------²å¼ş¹ÜÀí---------------"
-"ÅäÖÃNerdTree²å¼ş
+"-------------æ’ä»¶ç®¡ç†---------------"
+"é…ç½®NerdTreeæ’ä»¶
 map <F3> :NERDTreeMirror<CR>
 map <F3> :NERDTreeToggle<CR>
-"ÅäÖÃTaglist²å¼ş
+"é…ç½®Taglistæ’ä»¶
 "map <silent> <F9> :TlistToggle<cr> 
-"let Tlist_Show_One_File=1        "Ö»ÏÔÊ¾µ±Ç°ÎÄ¼şµÄtaglist£¬Ä¬ÈÏÊÇÏÔÊ¾¶à¸ö
-"let Tlist_Exit_OnlyWindow=1      "Èç¹ûtaglistÊÇ×îºóÒ»¸ö´°¿Ú£¬ÔòÍË³övim
-"let Tlist_Use_Right_Window = 1   "ÔÚÓÒ²à´°¿ÚÖĞÏÔÊ¾taglist
-"let Tlist_Use_SingleClick=1      "µ¥»÷Ê±Ìø×ª
-"ÅäÖÃctags²å¼ş
+"let Tlist_Show_One_File=1        "åªæ˜¾ç¤ºå½“å‰æ–‡ä»¶çš„taglistï¼Œé»˜è®¤æ˜¯æ˜¾ç¤ºå¤šä¸ª
+"let Tlist_Exit_OnlyWindow=1      "å¦‚æœtaglistæ˜¯æœ€åä¸€ä¸ªçª—å£ï¼Œåˆ™é€€å‡ºvim
+"let Tlist_Use_Right_Window = 1   "åœ¨å³ä¾§çª—å£ä¸­æ˜¾ç¤ºtaglist
+"let Tlist_Use_SingleClick=1      "å•å‡»æ—¶è·³è½¬
+"é…ç½®ctagsæ’ä»¶
 "set tags=tags;
 "set autochdir
 
@@ -90,8 +91,8 @@ map <F3> :NERDTreeToggle<CR>
 
 "-------------------vundle---------------  ---
 "git clone https://github.com/gmarik/vundle
-set rtp+=$VIM/vimfiles/bundle/vundle/       "VundleµÄÂ·¾¶
-call vundle#begin('$VIM/vimfiles/bundle/')  "²å¼şµÄ°²×°Â·¾¶
+set rtp+=$VIM/vimfiles/bundle/vundle/       "Vundleçš„è·¯å¾„
+call vundle#begin('$VIM/vimfiles/bundle/')  "æ’ä»¶çš„å®‰è£…è·¯å¾„
 Bundle 'gmarik/vundle'
 Plugin 'godlygeek/tabular'
 Plugin 'Pydiction'
@@ -101,21 +102,21 @@ Plugin 'scrooloose/nerdtree'
 call vundle#end()
 filetype plugin indent on
 
-"tabularÎÄ±¾¶ÔÆë
-":Tab /=        µÈºÅ¶ÔÆë
-":Tab /:        Ã°ºÅ¶ÔÆë
-":Tab /:\zs     Ã°ºÅºóµÄÎÄ×Ö¶ÔÆë
+"tabularæ–‡æœ¬å¯¹é½
+":Tab /=        ç­‰å·å¯¹é½
+":Tab /:        å†’å·å¯¹é½
+":Tab /:\zs     å†’å·åçš„æ–‡å­—å¯¹é½
 
-"Pydiction×Ô¶¯²¹È«   µã»÷[tab]¿ÉÒÔ¿´µ½´úÂë²¹È«
+"Pydictionè‡ªåŠ¨è¡¥å…¨   ç‚¹å‡»[tab]å¯ä»¥çœ‹åˆ°ä»£ç è¡¥å…¨
 "filetype plugin on
 "let g:pydiction_location = 'D:\Vim\vimfiles\ftplugin\pydiction\complete-dict'
 
-"flake8  python¾²Ì¬¼ì²é
+"flake8  pythoné™æ€æ£€æŸ¥
 "<F7>
 "change the max line length for PEP8:
 let g:flake8_max_line_length=99
 
-"tagbar²å¼şÊ¹ÓÃ   Éú³ÉOutlineÊÓÍ¼
+"tagbaræ’ä»¶ä½¿ç”¨   ç”ŸæˆOutlineè§†å›¾
 "nmap <F7> :TagbarToggle<CR>
 
 
@@ -123,13 +124,13 @@ let g:flake8_max_line_length=99
 "-----------------vim for node.js---------------
 "vim-nodejs-complete  
 "https://github.com/myhere/vim-nodejs-complete.git
-"¸´ÖÆafterÎÄ¼ş¼Ğµ½~\vimfiles\after
-"Ê¹ÓÃ·½·¨£ºÔÚ±à¼­js´úÂëÊ±ºò£¬°´ctrl-xºÍctrl-o½øÈëÌáÊ¾Ä£Ê½¡£
+"å¤åˆ¶afteræ–‡ä»¶å¤¹åˆ°~\vimfiles\after
+"ä½¿ç”¨æ–¹æ³•ï¼šåœ¨ç¼–è¾‘jsä»£ç æ—¶å€™ï¼ŒæŒ‰ctrl-xå’Œctrl-oè¿›å…¥æç¤ºæ¨¡å¼ã€‚
 
 "vim-node  
 "https://github.com/guileen/vim-node.git
-"¸´ÖÆdictÎÄ¼ş¼Ğµ½~\vimfiles\dict
-"Ìí¼Ó×ÖµäÎÄ¼ş 
+"å¤åˆ¶dictæ–‡ä»¶å¤¹åˆ°~\vimfiles\dict
+"æ·»åŠ å­—å…¸æ–‡ä»¶ 
 "au FileType javascript set dictionary+='D:\Vim\vimfiles\dict\node.dict'
 
 
@@ -137,7 +138,7 @@ let g:flake8_max_line_length=99
 source $VIMRUNTIME/vimrc_example.vim
 source $VIMRUNTIME/mswin.vim
 behave mswin
-set nobackup   "½ûÖ¹Éú³ÉÁÙÊ±ÎÄ¼ş
+set nobackup   "ç¦æ­¢ç”Ÿæˆä¸´æ—¶æ–‡ä»¶
 set diffexpr=MyDiff()
 function MyDiff()
   let opt = '-a --binary '
